@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal portfolio for a thoughtful designer and creative technologist.">
+  <title>Sharlyn Jin — Experimental Website</title>
+  <style>
+:root{--mint:#66c18c;--mist:#9abeaf;--green:#2c9678;--teal:#12aa9c;--purple:#8076a3;--ink:#2c9678;--paper:#66c18c;--line:#2c9678}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Trebuchet MS","Noto Sans TC",sans-serif;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;background:linear-gradient(125deg,#66c18c,#9abeaf 40%,#9abeaf);pointer-events:none;z-index:-2}.grain{position:fixed;inset:0;opacity:.12;pointer-events:none;z-index:10;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.26'/%3E%3C/svg%3E")}.site-header{height:88px;padding:0 clamp(24px,5vw,80px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:20}.logo{font-weight:900;letter-spacing:-.07em;font-size:24px;color:var(--ink);text-decoration:none}.logo span{color:var(--purple)}nav{display:flex;gap:36px}nav a,footer a{color:var(--ink);text-decoration:none;font-size:13px;text-transform:uppercase;letter-spacing:.12em;position:relative}nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:1px;background:var(--green);transition:.3s}nav a:hover::after{right:0}.language-button{border:1px solid var(--green);background:transparent;color:var(--green);border-radius:999px;padding:10px 15px 10px 18px;display:flex;align-items:center;gap:11px;font:600 12px inherit;letter-spacing:.04em;cursor:pointer;transition:.25s}.language-button:hover{background:var(--green);color:#9abeaf;transform:translateY(-2px)}.language-icon{width:23px;height:23px;display:grid;place-items:center;background:var(--purple);color:#9abeaf;border-radius:50%;font-size:11px}.hero{min-height:calc(100vh - 88px);padding:clamp(70px,10vw,145px) clamp(24px,8vw,130px);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;position:relative}.eyebrow{text-transform:uppercase;letter-spacing:.2em;color:var(--green);font-size:11px;font-weight:800;margin:0 0 25px}.hero h1,.section h2{font-family:"Palatino Linotype","Noto Serif TC",serif;font-weight:400;letter-spacing:-.055em;margin:0}.hero h1{font-size:clamp(64px,8.5vw,135px);line-height:.85}.hero h1 em{font-weight:400;color:var(--teal)}.hero-intro{font-size:clamp(16px,1.35vw,20px);line-height:1.7;max-width:610px;margin:40px 0;color:#2c9678}.primary-link,.email-link{display:inline-flex;gap:55px;align-items:center;color:var(--ink);font-weight:800;text-decoration:none;border-bottom:1px solid var(--ink);padding:12px 2px;text-transform:uppercase;letter-spacing:.13em;font-size:12px}.primary-link span:last-child,.email-link span:last-child{transition:.3s}.primary-link:hover span:last-child,.email-link:hover span:last-child{transform:translate(5px,5px)}.hero-art{height:min(38vw,520px);position:relative}.portrait-shape{position:absolute;width:55%;aspect-ratio:.73;left:24%;top:2%;background:linear-gradient(150deg,var(--mint),var(--mist));border-radius:48% 48% 25% 25% / 40% 40% 60% 60%;transform:rotate(7deg);display:grid;place-items:center;box-shadow:28px 28px 0 #8076a3}.portrait-shape span{font-size:70px;color:#9abeaf;animation:spin 12s linear infinite}.orbit{position:absolute;border:1px solid var(--purple);border-radius:50%;inset:5% 6%;transform:rotate(-20deg)}.orbit-two{inset:17% -4% 8% 15%;transform:rotate(25deg);border-color:var(--teal)}.hero-art p{position:absolute;right:0;bottom:3%;font:bold clamp(34px,4vw,62px)/.9 Georgia;color:var(--purple);margin:0}.scroll-note{position:absolute;left:32px;bottom:90px;writing-mode:vertical-rl;text-transform:uppercase;font-size:9px;letter-spacing:.25em;color:var(--green)}.section{position:relative;padding:120px clamp(24px,8vw,130px);border-top:1px solid var(--line)}.section-number{position:absolute;left:clamp(24px,4vw,60px);top:125px;color:var(--purple);font:italic 15px Georgia}.section-heading{margin-left:16%;max-width:900px}.section h2{font-size:clamp(45px,6vw,88px);line-height:1.02}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:12vw;margin:90px 0 0 16%}.about-grid>p{font:clamp(22px,2.4vw,34px)/1.45 Georgia;margin:0;color:#2c9678}.facts>div{padding:18px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:110px 1fr;gap:15px}.facts span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--green)}.facts strong{font-size:14px;font-weight:600}.work{background:var(--mist)}.work-header{display:flex;justify-content:space-between;align-items:end;margin-left:8%}.work-header h2{font-size:clamp(50px,6vw,90px)}.work-header>p{max-width:330px;line-height:1.65;margin:0 0 10px;color:#2c9678}.project-list{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:80px}.project-visual{height:440px;overflow:hidden;position:relative;transition:.4s}.project:hover .project-visual{transform:translateY(-8px)}.visual-one{background:var(--purple);display:grid;place-items:center;color:#9abeaf}.visual-one span{font:bold 72px Georgia;transform:rotate(-12deg)}.visual-one i{position:absolute;width:230px;height:230px;border:1px solid #9abeaf;border-radius:50%}.visual-two{background:var(--green);display:grid;place-items:center}.mini-card{background:#9abeaf;width:72%;aspect-ratio:.75;padding:38px;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(5deg);box-shadow:12px 15px 0 #12aa9c}.mini-card b{font:50px Georgia;color:var(--green)}.mini-card small{text-transform:uppercase;letter-spacing:.15em}.visual-three{background:var(--mint);display:flex;align-items:center;justify-content:center;gap:30px;color:#9abeaf}.visual-three span{font:100px "Noto Serif TC",Georgia}.visual-three span:last-child{transform:translateY(55px);color:var(--purple)}.project-meta{display:grid;grid-template-columns:35px 1fr 30px;gap:10px;padding:22px 0;border-top:1px solid #2c9678}.project-meta>span:first-child{font:italic 13px Georgia;color:var(--purple)}.project-meta h3{font:28px Georgia;margin:0 0 8px}.project-meta p{font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin:0;color:#2c9678}.arrow{font-size:20px}.contact{text-align:center;min-height:720px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}.contact h2{position:relative;z-index:1}.contact-orbit{position:absolute;width:min(48vw,650px);aspect-ratio:1;border:1px solid var(--purple);border-radius:50%;box-shadow:0 0 0 80px #66c18c,0 0 0 160px #9abeaf}.email-link{margin-top:50px;position:relative;z-index:1}.contact .eyebrow{position:relative;z-index:1}footer{padding:30px clamp(24px,5vw,80px);border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#2c9678}.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:900px){nav{display:none}.site-header{height:74px}.language-button span:first-child{display:none}.language-button{padding:7px}.hero{grid-template-columns:1fr;padding-top:90px}.hero-art{height:430px;margin-top:70px}.scroll-note{display:none}.section-number{display:none}.section-heading,.about-grid,.work-header{margin-left:0}.about-grid{grid-template-columns:1fr;gap:70px}.work-header{align-items:start;flex-direction:column;gap:30px}.project-list{grid-template-columns:1fr}.project-visual{height:500px}.contact{min-height:600px}footer{gap:20px;flex-wrap:wrap}}
+@media(max-width:560px){.hero h1{font-size:56px}.hero{padding-left:24px;padding-right:24px}.hero-art{height:320px}.hero-art p{font-size:35px}.portrait-shape span{font-size:50px}.section{padding:90px 24px}.section h2{font-size:43px}.about-grid{margin-top:55px}.project-visual{height:390px}.visual-three span{font-size:75px}.contact h2{font-size:43px}footer p:nth-child(2){display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.portrait-shape span{animation:none}}
+h1,h2,h3{font-family:Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif!important;font-weight:400!important;letter-spacing:-.025em}
+
+</style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Sharlyn Jin, home">SHARLYN<span>°</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#work" data-i18n="navWork">Work</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <button class="language-button" type="button" id="languageToggle" aria-label="Change language to Traditional Chinese">
+      <span data-i18n="changeLanguage">Change language</span>
+      <span class="language-icon" aria-hidden="true">文</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="eyebrow">Designer · maker · curious human</p>
+        <h1><span data-i18n="heroLine1">Welcome to</span><br><em data-i18n="heroLine2">Experiment 2</em></h1>
+        <p class="hero-intro" data-i18n="heroIntro">Hi! This is another experimental website I have made with Codex. Everything below are placeholders and none represents what I actually did. Thank you for visiting!</p>
+        <a class="primary-link" href="#work"><span data-i18n="viewWork">View selected work</span><span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="portrait-shape"><span>✦</span></div>
+        <p>FORM<br>&amp; FEEL</p>
+      </div>
+      <div class="scroll-note" data-i18n="scroll">Scroll to explore</div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-number">01</div>
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutLabel">A little about me</p>
+        <h2 data-i18n="aboutTitle">Good design should feel like a thoughtful conversation.</h2>
+      </div>
+      <div class="about-grid reveal">
+        <p data-i18n="aboutBody">My work lives where visual storytelling, technology, and human behavior meet. I enjoy turning complex thoughts into simple, memorable experiences—always with intention and personality.</p>
+        <div class="facts">
+          <div><span data-i18n="basedLabel">Based in</span><strong data-i18n="basedValue">Taipei · available worldwide</strong></div>
+          <div><span data-i18n="focusLabel">Focused on</span><strong data-i18n="focusValue">Identity · digital · interaction</strong></div>
+          <div><span data-i18n="currentlyLabel">Currently</span><strong data-i18n="currentlyValue">Open to select collaborations</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="section-number">02</div>
+      <div class="work-header reveal">
+        <div><p class="eyebrow" data-i18n="workLabel">Selected work</p><h2 data-i18n="workTitle">A few things I’ve made.</h2></div>
+        <p data-i18n="workIntro">A mix of identities, interfaces, and experiments made for people with bold ideas.</p>
+      </div>
+      <div class="project-list">
+        <article class="project reveal">
+          <div class="project-visual visual-one"><span>O / O</span><i></i></div>
+          <div class="project-meta"><span>01</span><div><h3 data-i18n="project1Title">Other / Other</h3><p data-i18n="project1Type">Brand identity · Art direction</p></div><span class="arrow">↗</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-visual visual-two"><div class="mini-card"><b>slowly</b><small>make room for quiet</small></div></div>
+          <div class="project-meta"><span>02</span><div><h3 data-i18n="project2Title">Slowly Studio</h3><p data-i18n="project2Type">Digital experience · Strategy</p></div><span class="arrow">↗</span></div>
+        </article>
+        <article class="project reveal">
+          <div class="project-visual visual-three"><span>花</span><span>間</span></div>
+          <div class="project-meta"><span>03</span><div><h3 data-i18n="project3Title">Among Flowers</h3><p data-i18n="project3Type">Campaign · Creative coding</p></div><span class="arrow">↗</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-orbit" aria-hidden="true"></div>
+      <p class="eyebrow reveal" data-i18n="contactLabel">Have something in mind?</p>
+      <h2 class="reveal" data-i18n="contactTitle">Let’s make something<br>worth remembering.</h2>
+      <a class="email-link reveal" href="mailto:hello@example.com"><span data-i18n="sayHello">Say hello</span><span>↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Sharlyn Jin</p>
+    <p data-i18n="footerNote">Made with curiosity and care.</p>
+    <a href="#home" data-i18n="backTop">Back to top ↑</a>
+  </footer>
+  <script>
+const translations = {
+  en: {
+    pageTitle: "Sharlyn Jin — Experimental Website", description: "An experimental website created by Sharlyn Jin with Codex.",
+    navAbout: "About", navWork: "Work", navContact: "Contact", changeLanguage: "Change language", eyebrow: "Designer · maker · curious human",
+    heroLine1: "Welcome to", heroLine2: "Experiment 2", heroIntro: "Hi! This is another experimental website I have made with Codex. Everything below are placeholders and none represents what I actually did. Thank you for visiting!",
+    viewWork: "View selected work", scroll: "Scroll to explore", aboutLabel: "A little about me", aboutTitle: "Good design should feel like a thoughtful conversation.",
+    aboutBody: "My work lives where visual storytelling, technology, and human behavior meet. I enjoy turning complex thoughts into simple, memorable experiences—always with intention and personality.",
+    basedLabel: "Based in", basedValue: "Taipei · available worldwide", focusLabel: "Focused on", focusValue: "Identity · digital · interaction", currentlyLabel: "Currently", currentlyValue: "Open to select collaborations",
+    workLabel: "Selected work", workTitle: "A few things I’ve made.", workIntro: "A mix of identities, interfaces, and experiments made for people with bold ideas.",
+    project1Title: "Other / Other", project1Type: "Brand identity · Art direction", project2Title: "Slowly Studio", project2Type: "Digital experience · Strategy", project3Title: "Among Flowers", project3Type: "Campaign · Creative coding",
+    contactLabel: "Have something in mind?", contactTitle: "Let’s make something<br>worth remembering.", sayHello: "Say hello", footerNote: "Made with curiosity and care.", backTop: "Back to top ↑"
+  },
+  zh: {
+    pageTitle: "Sharlyn Jin — 實驗性網站", description: "Sharlyn Jin 使用 Codex 製作的實驗性網站。",
+    navAbout: "關於我", navWork: "作品", navContact: "聯絡", changeLanguage: "切換語言", eyebrow: "設計師 · 創作者 · 好奇的人",
+    heroLine1: "歡迎來到", heroLine2: "實驗 2", heroIntro: "嗨！這是我使用 Codex 製作的另一個實驗性網站。以下所有內容皆為預留範例，並不代表我實際做過的事情。感謝你的造訪！",
+    viewWork: "瀏覽精選作品", scroll: "向下探索", aboutLabel: "關於我的一點故事", aboutTitle: "好的設計，應該像一場貼心的對話。",
+    aboutBody: "我的工作存在於視覺敘事、科技與人類行為的交會處。我喜歡把複雜的想法化為簡單而難忘的體驗，並始終保有清楚的意圖與獨特個性。",
+    basedLabel: "所在城市", basedValue: "臺北 · 接受全球合作", focusLabel: "專注領域", focusValue: "品牌識別 · 數位 · 互動", currentlyLabel: "近期狀態", currentlyValue: "開放精選合作邀約",
+    workLabel: "精選作品", workTitle: "一些我做過的事。", workIntro: "為擁有大膽想法的人，打造品牌識別、介面與實驗性作品。",
+    project1Title: "Other / Other", project1Type: "品牌識別 · 藝術指導", project2Title: "慢慢工作室", project2Type: "數位體驗 · 策略", project3Title: "花間", project3Type: "創意企劃 · 創意程式設計",
+    contactLabel: "心中有個想法嗎？", contactTitle: "一起創造一件<br>值得記住的事。", sayHello: "和我聊聊", footerNote: "以好奇與用心製作。", backTop: "回到頂端 ↑"
+  }
+};
+
+let language = "en";
+const toggle = document.querySelector("#languageToggle");
+
+function setLanguage(nextLanguage) {
+  language = nextLanguage;
+  document.documentElement.lang = language === "zh" ? "zh-Hant" : "en";
+  document.title = translations[language].pageTitle;
+  document.querySelector('meta[name="description"]').content = translations[language].description;
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    const value = translations[language][element.dataset.i18n];
+    if (value !== undefined) element.innerHTML = value;
+  });
+  toggle.setAttribute("aria-label", language === "en" ? "Change language to Traditional Chinese" : "切換網站語言為英文");
+  localStorage.setItem("site-language", language);
+}
+
+toggle.addEventListener("click", () => setLanguage(language === "en" ? "zh" : "en"));
+document.querySelector("#year").textContent = new Date().getFullYear();
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
+setLanguage(localStorage.getItem("site-language") === "zh" ? "zh" : "en");
+
+</script>
+</body>
+</html>
